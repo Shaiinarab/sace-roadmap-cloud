@@ -10,7 +10,7 @@ verified: 2026-12-11
 
 # CLOUD & INFRASTRUCTURE Roadmap | SACE — agent instructions
 
-Repo `sace-roadmap-cloud` (folder `roadmaps/cloud-roadmap/`, independent git clone — the Uni
+Repo `sace-roadmap-cloud` (folder `association/roadmaps/cloud-roadmap/`, independent git clone — the Uni
 workspace is not one repo, so there is no workspace-level undo here).
 
 ## Read first (pointers, do not rediscover)
