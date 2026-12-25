@@ -70,7 +70,7 @@
       "id": "ai-learning-plan",
       "type": "ai-learning",
       "priority": "high",
-      "status": "open",
+      "status": "claimed",
       "title": "Turn AI-LEARNING.md into a 4-week AI-assisted study plan for cloud and infrastructure",
       "question": "Using AI-LEARNING.md and the current stages of cloud and infrastructure, design a concrete 4-week plan: weekly diagnostic (5 questions), one guided project, Socratic prompts, AI-use declaration, and an AI-free 10-minute micro-viva. Cite learning-science evidence from 2025-2026 and keep tools free or low-cost in Iran.",
       "target_path": "wants/answers/ai-learning-plan.md",
@@ -83,7 +83,8 @@
       "sources_required": true,
       "filled_by": null,
       "filled_at": null,
-      "evidence": []
+      "evidence": [],
+      "claimed_by": "GPT-6 using GitHub, Exa, Context7 and Consensus"
     },
     {
       "id": "link-audit",
@@ -108,7 +109,7 @@
       "id": "stage-plan-refresh",
       "type": "curriculum",
       "priority": "high",
-      "status": "open",
+      "status": "claimed",
       "title": "Refresh the stage plan for cloud and infrastructure",
       "question": "Audit the current stages in this cloud and infrastructure roadmap against Zand curricula, Iranian infrastructure needs and 2026 tools. Propose a revised stage table: stage, outcome, project, evidence, AI role, time estimate. Keep the pathway standard (start card, diagnostic, next-steps, stages page).",
       "target_path": "wants/answers/stage-plan.md",
@@ -121,7 +122,8 @@
       "sources_required": false,
       "filled_by": null,
       "filled_at": null,
-      "evidence": []
+      "evidence": [],
+      "claimed_by": "GPT-6 using GitHub, Exa, Context7 and Consensus"
     },
     {
       "id": "ask-deep-research-iran-accessible-cloud-stack",
