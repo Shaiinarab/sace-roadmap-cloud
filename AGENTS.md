@@ -1,47 +1,59 @@
----
-type: AgentInstructions
-okf_version: "0.3"
-title: CLOUD & INFRASTRUCTURE Roadmap | SACE — agent instructions
-description: Per-repo agent harness for sace-roadmap-cloud (Uni roadmap folder cloud-roadmap). Pointer-style; the Uni spine at ../../AGENTS.md and the sace-roadmap skill hold the standards.
-tags: [sace, uni, instructions, okf, cloud-roadmap]
-status: active
-verified: 2026-12-11
----
+# AGENTS.md — SACE Cloud & Infrastructure Roadmap
 
-# CLOUD & INFRASTRUCTURE Roadmap | SACE — agent instructions
+## Project identity
 
-Repo `sace-roadmap-cloud` (folder `association/roadmaps/cloud-roadmap/`, independent git clone — the Uni
-workspace is not one repo, so there is no workspace-level undo here).
+This is an independent SACE student-learning initiative. It is not an official representative of Zand Institute or another institution. Do not imply institutional approval, funding, facilities or partnerships unless a primary source documents them.
 
-## Read first (pointers, do not rediscover)
+## Source and runtime
 
-- `../../AGENTS.md` — Uni spine: pathway standard, fonts standard, file/git safety.
-- `../../README.md` — taxonomy authority (naming `sace-<kind>-<subject>`).
-- `../../docs/2026-12-11-sace-status.md` — live state + checks actually run.
-- `../../wants/wants.md` — things the owner must supply; never invent them.
-- `../../.agents/skills/sace-roadmap/SKILL.md` — the sace-roadmap skill.
+- This repository publishes a static Persian RTL site through GitHub Pages.
+- `index.html` is the landing page and owns the self-check configuration/container.
+- `stages.html` is a static detailed view; it must not embed another copy of the diagnostic or load the diagnostic engine.
+- `assets/sace-diag.js` is the browser diagnostic engine. It must remain generic and safe for configuration text.
+- `assets/sace-pathway.css`, `assets/fonts.css` and `assets/fonts/*.woff2` are self-hosted assets.
+- `llms.txt`, `README.md`, `SIDEWAYS.md` and `wants/` are repository-local references.
+- There is no backend, cloud database, API service or build framework. The published site remains static HTML/CSS/JavaScript. TypeScript 7.1.2 is used only to type-check the JSDoc-annotated diagnostic JavaScript; no TypeScript bundle is required at runtime.
 
-## Local shape (verified 2026-12-11)
+## Local checks
 
-- `index.html` (title above), `stages.html`, `README.md`, `assets/sace-pathway.css`.
-## Standards that apply here
+Requirements: Node.js 24+ and npm for the diagnostic type-check/validator; Python 3 for local preview.
 
-- Pathway chrome: `.sace-bar`, `.sace-start`, `#sace-diag`, `#next-steps`, plus `stages.html`.
-- Fonts: self-hosted Vazirmatn — `assets/fonts.css` linked in `index.html` AND
-  `stages.html` immediately BEFORE `sace-pathway.css`; canonical copy is
-  `../zand-researcher/`. No CDN-only Persian fonts, no named-stack-only hope.
-- Humanized Persian, level-banded beginner → mid → final; diagnostic places, never gates.
+```bash
+npm ci
+npm run check
+python3 -m http.server 8000
+```
 
-## Safety (full rules in ../../AGENTS.md)
+Open `http://localhost:8000/index.html`.
 
-- Never hard-delete; never bulk `sed -i`; `write_file` replaces whole files —
-  append via str_replace/python and `wc -l` after.
-- Never print tokens/`.env` values. Push only on explicit ask, small commits, no force-push.
-- `media/technofan/` (Uni root) belongs to another agent: top-level `ls` only.
+The validator checks diagnostic config structure, question/answer indices, page navigation, and the absence of unsafe renderer patterns. It does not verify every external URL or guarantee access from an Iranian network.
 
-## Verify (only what you touched)
+## Diagnostic integrity and security
 
-- Live: `curl --noproxy '*' -s https://shaiinarab.github.io/sace-roadmap-cloud/assets/fonts.css`
-  and one `.woff2` → 200; confirm the fonts.css link is in the live HTML.
-- Frontmatter: every concept `.md` needs parseable YAML + non-empty `type`.
-- Report honestly what ran and what did not.
+- This short quiz is an orientation self-check, not a standardized assessment, psychometric CAT, placement certificate or proof of mastery.
+- One question cannot establish proficiency in a topic.
+- Use `createElement` and `textContent`; never inject config or user-facing text through `innerHTML`.
+- Accept only same-origin or HTTPS links; external anchors must use `rel="noopener noreferrer"`.
+- Preserve keyboard operation, visible focus, screen-reader announcements and reduced-motion behavior.
+- Keep the sole diagnostic configuration in `index.html`; keep `stages.html` linked to the real index anchor.
+
+## Iran-first, local-first curriculum rules
+
+- A local VM, localhost or private LAN must be sufficient for the base path.
+- A public domain, public IPv4, VPS, cloud account or hosted GPU is optional—not a prerequisite for learning containers, Compose, backup, monitoring or basic orchestration.
+- A public TLS/DNS exercise may need a domain and reachable endpoint; label that as an optional deployment lab and state possible costs.
+- Do not claim a cloud free tier is available without a card/KYC or in Iran unless current official evidence and direct access tests establish that.
+- Do not recommend a public registry mirror as trusted solely because it appears in a list. Record owner, TLS, status, digest/provenance, maintenance and privacy constraints; otherwise mark it OPEN/optional.
+- Prefer upstream signed releases, checksums, pinned versions, private/local registries, cached artifacts and documented air-gap paths.
+- Keep secrets out of Git and public AI tools. Use synthetic data for public labs.
+
+## Evidence and versions
+
+- Cite primary upstream documentation and exact release pages for changing versions.
+- Record checked dates for changing technical claims.
+- Distinguish free software, free hosted service, free trial, hardware cost and hosted compute.
+- Never describe an experimental or heuristic self-check as a validated proficiency test.
+
+## Wants workflow
+
+Before working on a wants item, read this file, `README.md`, `AI-LEARNING.md` and `wants/README.md`. Claim one open item, write only to its declared `target_path`, cite primary sources with URLs and access dates, and mark unverified access/cost as OPEN. Update `wants/wants.json` and `wants/README.md` only after acceptance criteria are met.
