@@ -4,7 +4,7 @@
   "repo_url": "https://github.com/Shaiinarab/sace-roadmap-cloud",
   "live_url": "https://shaiinarab.github.io/sace-roadmap-cloud/",
   "kind": "roadmap",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "protocol": {
     "read_first": [
       "AGENTS.md (if present)",
@@ -29,7 +29,7 @@
       "id": "deep-research-2026",
       "type": "deep-research",
       "priority": "high",
-      "status": "open",
+      "status": "claimed",
       "title": "Deep research: cloud and infrastructure in 2026 for Iranian students",
       "question": "Research the 2026 state of cloud and infrastructure for an Iranian university student with no credit card and no KYC. Map: (a) the 10 highest-value free/accessible resources (courses, docs, tools, communities) with URLs and access dates; (b) what changed since 2024 (new tools, standards, libraries, models); (c) dead links or outdated stages in https://shaiinarab.github.io/sace-roadmap-cloud/; (d) the minimum project portfolio that proves real skill; (e) 5 creative ways AI can guide learning without replacing thinking.",
       "target_path": "wants/answers/deep-research-2026.md",
@@ -42,7 +42,8 @@
       "sources_required": true,
       "filled_by": null,
       "filled_at": null,
-      "evidence": []
+      "evidence": [],
+      "claimed_by": "GPT-6 using GitHub, Exa and official project documentation"
     },
     {
       "id": "ai-learning-plan",
