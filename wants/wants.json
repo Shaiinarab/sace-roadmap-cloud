@@ -70,7 +70,7 @@
       "id": "ai-learning-plan",
       "type": "ai-learning",
       "priority": "high",
-      "status": "claimed",
+      "status": "filled",
       "title": "Turn AI-LEARNING.md into a 4-week AI-assisted study plan for cloud and infrastructure",
       "question": "Using AI-LEARNING.md and the current stages of cloud and infrastructure, design a concrete 4-week plan: weekly diagnostic (5 questions), one guided project, Socratic prompts, AI-use declaration, and an AI-free 10-minute micro-viva. Cite learning-science evidence from 2025-2026 and keep tools free or low-cost in Iran.",
       "target_path": "wants/answers/ai-learning-plan.md",
@@ -81,9 +81,20 @@
         "All sources have URLs and dates"
       ],
       "sources_required": true,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": [],
+      "filled_by": "GPT-6 using GitHub, Exa and Consensus",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://consensus.app/papers/gardella-prather-fast-and-forgettable-a-controlled-study-of-novices/w:aa1c6463-e3ea-43f6-b754-f1c016a2be8a/?utm_source=chatgpt",
+        "https://consensus.app/papers/grewe-vedislav-using-generative-ai-in-higher-programming/w:1ef40fd6-474e-4aed-a377-7090c710ce22/?utm_source=chatgpt",
+        "https://consensus.app/papers/maier-gunzenhäuser-a-metaanalysis-of-the-effect-of-generative-ai-on/w:b61abf1c-9ea0-4152-899d-512817298a4a/?utm_source=chatgpt",
+        "https://podman.io/docs",
+        "https://docs.docker.com/engine/",
+        "https://docs.k3s.io/installation/airgap",
+        "https://opentofu.org/docs/v1.13/language/state/encryption/",
+        "https://prometheus.io/docs/introduction/overview/",
+        "https://opentelemetry.io/docs/collector/",
+        "https://restic.readthedocs.io/en/stable/"
+      ],
       "claimed_by": "GPT-6 using GitHub, Exa, Context7 and Consensus"
     },
     {
@@ -109,7 +120,7 @@
       "id": "stage-plan-refresh",
       "type": "curriculum",
       "priority": "high",
-      "status": "claimed",
+      "status": "filled",
       "title": "Refresh the stage plan for cloud and infrastructure",
       "question": "Audit the current stages in this cloud and infrastructure roadmap against Zand curricula, Iranian infrastructure needs and 2026 tools. Propose a revised stage table: stage, outcome, project, evidence, AI role, time estimate. Keep the pathway standard (start card, diagnostic, next-steps, stages page).",
       "target_path": "wants/answers/stage-plan.md",
@@ -120,9 +131,19 @@
         "Changes reference actual files in this repo"
       ],
       "sources_required": false,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": [],
+      "filled_by": "GPT-6 using GitHub, Exa and official project documentation",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://podman.io/docs",
+        "https://docs.docker.com/engine/",
+        "https://docs.k3s.io/installation/airgap",
+        "https://opentofu.org/docs/v1.13/language/state/encryption/",
+        "https://prometheus.io/docs/introduction/overview/",
+        "https://opentelemetry.io/docs/collector/",
+        "https://restic.readthedocs.io/en/stable/",
+        "https://slsa.dev/spec/v1.2/",
+        "https://github.com/ossf/scorecard"
+      ],
       "claimed_by": "GPT-6 using GitHub, Exa, Context7 and Consensus"
     },
     {
