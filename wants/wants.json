@@ -101,7 +101,7 @@
       "id": "link-audit",
       "type": "content-audit",
       "priority": "medium",
-      "status": "open",
+      "status": "filled",
       "title": "Link audit for cloud and infrastructure (https://shaiinarab.github.io/sace-roadmap-cloud/)",
       "question": "Check every outbound link in this repository (README.md, index.html, stages.html and docs if present) with a live HTTP request. Report status code, final URL, replacement suggestion and checked date. Do not silently drop a link.",
       "target_path": "wants/answers/link-audit.md",
@@ -112,9 +112,24 @@
         "Checked date is included for every row"
       ],
       "sources_required": false,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 using Exa web fetch and GitHub",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://docs.docker.com/",
+        "https://docs.k3s.io/",
+        "https://github.com/Shaiinarab/sace-roadmap-cloud",
+        "https://github.com/awesome-selfhosted/awesome-selfhosted",
+        "https://kubernetes.io/docs/home/",
+        "https://man7.org/linux/man-pages/",
+        "https://shaiinarab.github.io/sace-hub/",
+        "https://shaiinarab.github.io/sace-hub/programs/",
+        "https://shaiinarab.github.io/sace-roadmap-cloud/",
+        "https://shaiinarab.github.io/sace-roadmap-electronics/",
+        "https://shaiinarab.github.io/sace-roadmap-linux/",
+        "https://shaiinarab.github.io/sace-roadmap-networking/",
+        "https://shaiinarab.github.io/sace-roadmap-special-ops/",
+        "https://slsa.dev/"
+      ]
     },
     {
       "id": "stage-plan-refresh",
