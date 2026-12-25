@@ -22,7 +22,11 @@ Any AI assistant with web/search/code connections can fill these. Students and h
 
 ## Completed answers
 
-- [Cloud & Infrastructure in 2026](answers/deep-research-2026.md) — 10 self-hosted tools/resources, 2024–2026 release changes, K3s air-gap, backup, licensing, roadmap audit and local-first portfolio. Checked 2026-12-25.
+- [Cloud & Infrastructure in 2026](answers/deep-research-2026.md) — resources, release changes, K3s air-gap, backup, licensing and local-first audit.
+- [Four-week AI-assisted cloud study plan](answers/ai-learning-plan.md) — 32-hour schedule, weekly artifact and AI-free micro-viva.
+- [Verifiable cloud infrastructure stage plan](answers/stage-plan.md) — projects, evidence and acceptance criteria for stages 00–08 plus CAP.
+
+All three reviewed 2026-12-25; live region access remains OPEN.
 
 ## Schema
 `wants.json` uses schema `sace-wants-v1`. Fields per item: `id`, `type`, `priority`, `status`, `title`, `question`, `target_path`, `format`, `acceptance`, `sources_required`, `filled_by`, `filled_at`, `evidence`.
