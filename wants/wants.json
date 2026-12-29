@@ -4,7 +4,7 @@
   "repo_url": "https://github.com/Shaiinarab/sace-roadmap-cloud",
   "live_url": "https://shaiinarab.github.io/sace-roadmap-cloud/",
   "kind": "roadmap",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "protocol": {
     "read_first": [
       "AGENTS.md (if present)",
@@ -29,7 +29,7 @@
       "id": "deep-research-2026",
       "type": "deep-research",
       "priority": "high",
-      "status": "open",
+      "status": "filled",
       "title": "Deep research: cloud and infrastructure in 2026 for Iranian students",
       "question": "Research the 2026 state of cloud and infrastructure for an Iranian university student with no credit card and no KYC. Map: (a) the 10 highest-value free/accessible resources (courses, docs, tools, communities) with URLs and access dates; (b) what changed since 2024 (new tools, standards, libraries, models); (c) dead links or outdated stages in https://shaiinarab.github.io/sace-roadmap-cloud/; (d) the minimum project portfolio that proves real skill; (e) 5 creative ways AI can guide learning without replacing thinking.",
       "target_path": "wants/answers/deep-research-2026.md",
@@ -40,15 +40,37 @@
         "At least 5 concrete proposed changes cite a file or section in this repo"
       ],
       "sources_required": true,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 using GitHub, Exa and official project documentation",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://docs.docker.com/engine/install/",
+        "https://docs.docker.com/engine/release-notes/29",
+        "https://podman.io/docs",
+        "https://podman.io/docs/installation",
+        "https://github.com/containers/podman/releases",
+        "https://docs.k3s.io/installation/airgap",
+        "https://docs.k3s.io/release-notes/v1.35.X",
+        "https://kubernetes.io/releases/1.35/",
+        "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
+        "https://opentofu.org/docs/v1.13/language/settings/backends/local/",
+        "https://opentofu.org/docs/v1.13/language/state/encryption/",
+        "https://docs.ansible.com/projects/ansible/latest/",
+        "https://prometheus.io/download/",
+        "https://opentelemetry.io/docs/collector/",
+        "https://opentelemetry.io/docs/collector/quick-start/",
+        "https://restic.readthedocs.io/en/stable/",
+        "https://restic.readthedocs.io/en/stable/030_preparing_a_new_repo.html",
+        "https://slsa.dev/spec/v1.2/",
+        "https://slsa.dev/blog/2025/11/announce-slsa-v1.2",
+        "https://github.com/ossf/scorecard"
+      ],
+      "claimed_by": "GPT-6 using GitHub, Exa and official project documentation"
     },
     {
       "id": "ai-learning-plan",
       "type": "ai-learning",
       "priority": "high",
-      "status": "open",
+      "status": "filled",
       "title": "Turn AI-LEARNING.md into a 4-week AI-assisted study plan for cloud and infrastructure",
       "question": "Using AI-LEARNING.md and the current stages of cloud and infrastructure, design a concrete 4-week plan: weekly diagnostic (5 questions), one guided project, Socratic prompts, AI-use declaration, and an AI-free 10-minute micro-viva. Cite learning-science evidence from 2025-2026 and keep tools free or low-cost in Iran.",
       "target_path": "wants/answers/ai-learning-plan.md",
@@ -59,15 +81,27 @@
         "All sources have URLs and dates"
       ],
       "sources_required": true,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 using GitHub, Exa and Consensus",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://consensus.app/papers/gardella-prather-fast-and-forgettable-a-controlled-study-of-novices/w:aa1c6463-e3ea-43f6-b754-f1c016a2be8a/?utm_source=chatgpt",
+        "https://consensus.app/papers/grewe-vedislav-using-generative-ai-in-higher-programming/w:1ef40fd6-474e-4aed-a377-7090c710ce22/?utm_source=chatgpt",
+        "https://consensus.app/papers/maier-gunzenhäuser-a-metaanalysis-of-the-effect-of-generative-ai-on/w:b61abf1c-9ea0-4152-899d-512817298a4a/?utm_source=chatgpt",
+        "https://podman.io/docs",
+        "https://docs.docker.com/engine/",
+        "https://docs.k3s.io/installation/airgap",
+        "https://opentofu.org/docs/v1.13/language/state/encryption/",
+        "https://prometheus.io/docs/introduction/overview/",
+        "https://opentelemetry.io/docs/collector/",
+        "https://restic.readthedocs.io/en/stable/"
+      ],
+      "claimed_by": "GPT-6 using GitHub, Exa, Context7 and Consensus"
     },
     {
       "id": "link-audit",
       "type": "content-audit",
       "priority": "medium",
-      "status": "open",
+      "status": "filled",
       "title": "Link audit for cloud and infrastructure (https://shaiinarab.github.io/sace-roadmap-cloud/)",
       "question": "Check every outbound link in this repository (README.md, index.html, stages.html and docs if present) with a live HTTP request. Report status code, final URL, replacement suggestion and checked date. Do not silently drop a link.",
       "target_path": "wants/answers/link-audit.md",
@@ -78,15 +112,30 @@
         "Checked date is included for every row"
       ],
       "sources_required": false,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 using Exa web fetch and GitHub",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://docs.docker.com/",
+        "https://docs.k3s.io/",
+        "https://github.com/Shaiinarab/sace-roadmap-cloud",
+        "https://github.com/awesome-selfhosted/awesome-selfhosted",
+        "https://kubernetes.io/docs/home/",
+        "https://man7.org/linux/man-pages/",
+        "https://shaiinarab.github.io/sace-hub/",
+        "https://shaiinarab.github.io/sace-hub/programs/",
+        "https://shaiinarab.github.io/sace-roadmap-cloud/",
+        "https://shaiinarab.github.io/sace-roadmap-electronics/",
+        "https://shaiinarab.github.io/sace-roadmap-linux/",
+        "https://shaiinarab.github.io/sace-roadmap-networking/",
+        "https://shaiinarab.github.io/sace-roadmap-special-ops/",
+        "https://slsa.dev/"
+      ]
     },
     {
       "id": "stage-plan-refresh",
       "type": "curriculum",
       "priority": "high",
-      "status": "open",
+      "status": "filled",
       "title": "Refresh the stage plan for cloud and infrastructure",
       "question": "Audit the current stages in this cloud and infrastructure roadmap against Zand curricula, Iranian infrastructure needs and 2026 tools. Propose a revised stage table: stage, outcome, project, evidence, AI role, time estimate. Keep the pathway standard (start card, diagnostic, next-steps, stages page).",
       "target_path": "wants/answers/stage-plan.md",
@@ -97,9 +146,20 @@
         "Changes reference actual files in this repo"
       ],
       "sources_required": false,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": []
+      "filled_by": "GPT-6 using GitHub, Exa and official project documentation",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://podman.io/docs",
+        "https://docs.docker.com/engine/",
+        "https://docs.k3s.io/installation/airgap",
+        "https://opentofu.org/docs/v1.13/language/state/encryption/",
+        "https://prometheus.io/docs/introduction/overview/",
+        "https://opentelemetry.io/docs/collector/",
+        "https://restic.readthedocs.io/en/stable/",
+        "https://slsa.dev/spec/v1.2/",
+        "https://github.com/ossf/scorecard"
+      ],
+      "claimed_by": "GPT-6 using GitHub, Exa, Context7 and Consensus"
     },
     {
       "id": "ask-deep-research-iran-accessible-cloud-stack",

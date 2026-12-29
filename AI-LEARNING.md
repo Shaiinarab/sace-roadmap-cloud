@@ -5,14 +5,16 @@
 این راهنما می‌گوید چطور از هوش مصنوعی کمک بگیری و در همان حال خودت یاد بگیری. هوش مصنوعی باید مثل معلم خصوصی، منتقد و آزمون‌گیر کار کند؛ نه ماشینی که جواب آماده بدهد.
 
 ## چرا این راهنما مهم است
-شواهد تازه دو طرف دارد:
-- در یک کارآزمایی تصادفی با ۲٬۳۷۹ دانشجو (۲۰۲۶)، دسترسی به معلم هوش مصنوعی ادغام‌شده در درس، نمره نهایی را ۰٫۳۷ انحراف معیار کم کرد و مشارکت در سامانه درس را ۰٫۹۰ انحراف معیار پایین آورد (EdWorkingPaper 26-1598).
-- در سوی دیگر، یک کارآزمایی تصادفی (Scientific Reports، ۲۰۲۵) نشان داد معلم هوش مصنوعی خوب می‌تواند یادگیری را بیشتر از کلاس فعال کند.
-- فراتحلیل ۲۲ مطالعه کنترل‌شده (۲۰۲۶) برای یادگیری پروژه‌محور با پشتیبانی هوش مصنوعی اثر کلی ۰٫۸۱۹ یافت؛ به شرط طراحی فعال و پرسش از دانشجو.
-- چارچوب AILit سازمان همکاری و توسعه اقتصادی (OECD، ۲۰۲۶) سه گام دارد: درگیر شدن با هوش مصنوعی، ساختن با آن، و مدیریت آن.
-- چارچوب مهندسی CDIO (۲۰۲۶) می‌گوید اعلام استفاده از هوش مصنوعی، دفاع شفاهی کوتاه و شاهد فرایند، جای نمره دادن فقط به خروجی را می‌گیرد.
 
-نتیجه: خروجی هوش مصنوعی بدون راستی‌آزمایی ارزش یادگیری ندارد. سود واقعی وقتی است که تو بپرسی، بررسی کنی، اصلاح کنی و بتوانی بدون کمک دوباره بسازی.
+شواهد آموزشی درباره GenAI هنوز نوپا و وابسته به طراحی مداخله‌اند؛ یک مطالعه یا یک اندازه اثر را نباید به همه دانشجویان، درس‌ها و ابزارها تعمیم داد.
+
+- یک working paper در ۲۰۲۶ با ۲٬۳۷۹ دانشجو، در یک اجرای مشخص از معلم AI ادغام‌شده در سامانه درس، افت میانگین نمره نهایی و مشارکت سامانه‌ای را گزارش کرد. این نتیجه درباره همان ابزار، نحوه معرفی و محیط دانشگاهی است؛ اثبات نمی‌کند هر نوع استفاده از AI زیان‌آور است. منبع working paper است، نه حکم قطعی درباره همه روش‌های تدریس.
+- یک کارآزمایی در Scientific Reports (۲۰۲۵) در درس فیزیک دانشگاهی، یک معلم AI ساختاریافته را با کلاس فعال مقایسه کرد و برای همان مداخله نتیجه بهتری گزارش داد. این یافته را نباید به چت‌بات عمومی، آموزش زیرساخت یا همه رشته‌ها تعمیم داد.
+- یک فراتحلیل سه‌سطحی در ۲۰۲۶، ۲۲ مطالعه کنترل‌شده را ترکیب کرد و اثر خام g=0.819 گزارش داد؛ تحلیل PEESE برای اثر مطالعات کوچک برآورد را به g=0.378 کاهش داد. نتیجه امیدوارکننده اما مقدماتی است؛ طراحی فعال، نوع درس و روش ارزیابی اهمیت دارند.
+- چارچوب AILit سازمان همکاری و توسعه اقتصادی (OECD، ۲۰۲۶) برای سواد AI دانش‌آموزان مدرسه‌ای طراحی شده است؛ می‌توان از آن الهام گرفت، اما نباید آن را استاندارد رسمی آموزش دانشگاهی یا مهندسی زیرساخت معرفی کرد.
+- سند CDIO درباره ارزیابی در عصر AI یک مشارکت/پیشنهاد کنفرانسی است، نه الزام رسمی یا استاندارد اعتبارسنجی‌شده.
+
+نتیجه عملی این مسیر: AI برای نقد پیکربندی، طراحی سناریوی خرابی و پرسیدن سؤال مفید است؛ اما فرمان، تنظیمات امنیتی، هزینه و روش بازیابی باید در آزمایشگاه محلی و با مستندات رسمی راستی‌آزمایی شوند. سرعت گرفتن با AI را با یادگیری یا آمادگی عملیات واقعی یکی نگیر.
 
 ## روش چهار مرحله‌ای برای هر تمرین
 ۱. **اول خودت:** ده دقیقه بدون هوش مصنوعی تلاش کن. آنچه می‌دانی و آنچه گیر کرده‌ای را بنویس.
@@ -21,12 +23,19 @@
 ۴. **بازتولید و توضیح:** خروجی نهایی را بدون نگاه به هوش مصنوعی دوباره بساز یا در سه دقیقه برای یک نفر توضیح بده.
 
 ## پیاده‌سازی در این مسیر
-ابزارهای بومی و بی‌وابسته به کارت اعتباری را در اولویت بگذار؛ هر آزمایش را روی سرور محلی یا رایگان تکرار کن.
+ابزارهای self-hosted و بی‌نیاز از حساب ابری/کارت را در اولویت بگذار؛ آزمایش را روی لپ‌تاپ، VM یا شبکه محلی انجام بده. سرویس میزبانی‌شده یا VPS را رایگان و همیشه در دسترس فرض نکن.
 - هر مرحله را با یک پروژه کوچک تمام کن که خروجی عمومی دارد: مخزن کد، نوشته، ویدیو کوتاه یا نمودار.
 - در هر تمرین بخش «اعلان استفاده از هوش مصنوعی» را پر کن: ابزار، کار، چه چیزی را خودت تغییر داده‌ای یا بررسی کرده‌ای.
-- یک بار در هفته آزمون بدون هوش مصنوعی بگیر: ده سوال از خودت، بسته به مرحله.
-- منابع اصلی را فقط از لینک‌های پیشنهادی خود مسیر انتخاب کن و هر لینک مرده را در `wants/` ثبت کن.
+- یک بار در هفته آزمون بدون هوش مصنوعی بگیر: یک سناریوی خرابی و پنج سؤال کوتاه متناسب با مرحله.
+- منابع را از مستندات رسمی upstream انتخاب کن؛ نسخه، تاریخ بررسی و محدودیت منطقه‌ای را ثبت کن. لینک مرده یا دسترسی نامعلوم را در `wants/` ثبت کن.
 - برای دیدن نقشه راه و سنجش تشخیصی، صفحه اصلی مسیر را باز کن: https://shaiinarab.github.io/sace-roadmap-cloud/
+
+## ایمنی و حریم خصوصی
+
+- هرگز API key، password، SSH private key، token، فایل env، آدرس عمومی سرور واقعی یا config حاوی secret را در مدل عمومی نگذار.
+- برای نقد امنیتی، IPها، hostnames، نام کاربرها و secretها را با داده ساختگی جایگزین کن.
+- فرمان‌های حذف، تغییر firewall، migration، rotate key و restore را ابتدا در VM آزمایش کن؛ اجرای روی سرور واقعی فقط با backup و بازبینی انسانی.
+- پیشنهاد AI درباره شبکه، IAM یا firewall را بدون بررسی diff و مستندات upstream روی production اعمال نکن.
 
 ## قالب اعلان استفاده از هوش مصنوعی
 ```
@@ -38,24 +47,41 @@
 ```
 
 ## چند دستور آماده برای شروع گفت‌وگو
-- «جواب نده. از من درباره این مبحث سوال بپرس تا بفهمی کجا را اشتباه می‌فهمم.»
-- «این کد یا نوشته من است. اول سه اشکال واقعی و قابل بررسی پیدا کن، بعد راهنمایی کن؛ کد جایگزین کامل نده.»
-- «پنج سوال از این مرحله بساز که با جواب کوتاه، فهم واقعی من را بسنجد.»
-- «ادعای زیر را بررسی کن: چه بخشی قابل اثبات است، چه بخشی نیاز به منبع دارد، و منبع دست‌اول کجاست؟»
+
+- «نقشه معماری من را نقد کن. فرض‌ها، single point of failure، هزینه پنهان و مسیر جایگزین را فهرست کن؛ هیچ سرویس ابری را پیش‌فرض نگیر.»
+- «این compose/manifest ساختگی است. privilege، port exposure، secret handling، volume و healthcheck را بررسی کن؛ تغییرات را توضیح بده، نه اینکه خودکار جایگزین کنی.»
+- «یک سناریوی incident بی‌خطر بساز. فقط یک سؤال در هر نوبت بپرس و تا وقتی فرضیه من را نشنیده‌ای، راه‌حل را نگو.»
+- «runbook backup/restore را نقد کن. مرحله‌ای را که قابل اجرا نیست یا مالک/زمان/معیار موفقیت ندارد مشخص کن.»
+- «برای این claim فنی، منبع رسمی، نسخه و تاریخ انتشار را پیدا کن. اگر منبع دست‌اول نیست یا ایران-access نامعلوم است، OPEN بنویس.»
 
 ## سنجش هفتگی
 - خروجی هفته را جمع کن و در یک پوشه شواهد بگذار.
 - سه سوال مصاحبه کوتاه با خودت: چه ساختم؟ کجا هوش مصنوعی اشتباه گفت و من فهمیدم؟ هفته بعد چه چیزی را بدون کمک دوباره می‌سازم؟
 - اگر بدون هوش مصنوعی نتوانستی توضیح بدهی، آن بخش را هنوز یاد نگرفته‌ای؛ برگرد به مرحله ۱.
 
-## منابع
-- EdWorkingPaper 26-1598 (2026) — course-integrated AI tutoring RCT, 2,379 students — https://edworkingpapers.com/sites/default/files/ai26-1598.pdf
-- Scientific Reports (2025) — AI tutoring RCT vs in-class active learning — https://www.nature.com/articles/s41598-025-97652-6
-- ScienceDirect (2026) — project-based learning with GenAI, three-level meta-analysis — https://www.sciencedirect.com/science/article/pii/S0001691826015350
-- OECD AILit framework (2026) — Empowering Learners for the Age of AI — https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/empowering-learners-for-the-age-of-ai_2f8315e7/65cd27d4-en.pdf
-- OECD Digital Education Outlook 2026 — GenAI for skill development and assessment — https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en/full-report/generative-ai-for-human-skill-development-and-assessment-implications-for-existing-practices-and-new-horizons_7812941f.html
-- CDIO (2026) — redesigning assessment for AI-supported project-based learning — https://www.cdio.org/sites/default/files/documents/2026-07/contribution_110_final_d1.pdf
-- Springer, Educational Psychology Review (2026) — Augmentation or Erosion? Regulating Cognitive Offloading — https://link.springer.com/article/10.1007/s10648-026-10224-6
+## منابع پژوهشی و تاریخ بررسی
 
-## کارهای باز برای پژوهش
-فایل `wants/README.md` و `wants/wants.json` را ببین. هر دستیار هوش مصنوعی با اتصال جست‌وجو می‌تواند این کارها را انجام دهد و نتیجه را در `wants/answers/` بگذارد.
+- EdWorkingPaper 26-1598 (۲۰۲۶) — course-integrated AI tutoring RCT, 2,379 students; working paper and context-specific result — https://edworkingpapers.com/sites/default/files/ai26-1598.pdf
+- Scientific Reports (۲۰۲۵) — structured AI tutor trial in university physics — https://www.nature.com/articles/s41598-025-97652-6
+- ScienceDirect (۲۰۲۶) — three-level meta-analysis of GenAI-assisted project-based learning; raw and PEESE-adjusted effects — https://www.sciencedirect.com/science/article/pii/S0001691826015350
+- OECD AILit framework (۲۰۲۶) — school-level AI literacy framework; inspiration, not a university engineering standard — https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/empowering-learners-for-the-age-of-ai_2f8315e7/65cd27d4-en.pdf
+- OECD Digital Education Outlook 2026 — https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en/full-report/generative-ai-for-human-skill-development-and-assessment-implications-for-existing-practices-and-new-horizons_7812941f.html
+- CDIO (۲۰۲۶) — contribution on assessment in AI-supported project-based learning; proposal, not binding standard — https://www.cdio.org/sites/default/files/documents/2026-07/contribution_110_final_d1.pdf
+
+## منابع فنی مسیر
+
+- K3s air-gap install — https://docs.k3s.io/installation/airgap
+- Docker Engine — https://docs.docker.com/engine/
+- Podman — https://podman.io/docs
+- OpenTofu state encryption — https://opentofu.org/docs/v1.13/language/state/encryption/
+- Prometheus — https://prometheus.io/docs/introduction/overview/
+- OpenTelemetry Collector — https://opentelemetry.io/docs/collector/
+- restic — https://restic.readthedocs.io/en/stable/
+
+تمام صفحات بالا در ۲۰۲۶-۱۲-۲۵ بررسی شدند؛ دسترسی از شبکه داخل ایران برای سرویس‌های میزبانی‌شده یا دریافت فایل‌ها OPEN است.
+
+
+## برنامه‌های اجرایی این مسیر
+
+- [برنامه چهار‌هفته‌ای یادگیری ابر و زیرساخت با کمک AI](wants/answers/ai-learning-plan.md) — چهار هفته، هر هفته artifact عمومی و آزمون بدون AI.
+- [بازبینی اجرایی مراحل Cloud & Infrastructure](wants/answers/stage-plan.md) — معیار پذیرش و شواهد هر مرحله؛ این سند پیشنهاد آموزشی است و هنوز به شکل خودکار در HTML تولید نمی‌شود.
