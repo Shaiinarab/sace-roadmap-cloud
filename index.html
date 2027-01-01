@@ -68,6 +68,8 @@ footer a{color:var(--accent)}
 @media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
 </style>
 <link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/topic.css">
 </head>
 <body>
 <a class="skip" href="#main">پرش به محتوای اصلی</a>
@@ -82,11 +84,14 @@ footer a{color:var(--accent)}
 
 <main id="main">
 <section class="hero" id="top"><div class="wrap">
+<div class="rp-copy">
 <p class="eyebrow">SACE ROADMAP · ابر و زیرساخت (با فرض ایران)</p>
 <h1>سرویس را<br>خودت بالا بیاور.</h1>
 <p class="hero-copy">این مسیر با محدودیت‌های احتمالی دسترسی سرویس‌های بیرونی در نظر گرفته شده است. تمرکز بر چیزی است که می‌توانی روی سخت‌افزار خودت اجرا و کنترل کنی: Linux، کانتینر، registry/cache محلی، orchestration متناسب، backup و پایش. هر mirror یا سرویس بیرونی باید جداگانه از نظر مالکیت، امنیت، هزینه و دسترسی بررسی شود.</p>
 <div class="pills"><span class="pill">Docker/Podman</span><span class="pill">k3s</span><span class="pill">رجیستری و cache محلی</span><span class="pill">CI/CD</span><span class="pill">SLO</span><span class="pill">بازیابی</span></div>
 <div class="actions"><a class="cta" href="#roadmap">شروع مسیر</a><a class="cta ghost" href="#sace-diag">خودارزیابی کوتاه: نقطه شروع کجاست؟</a></div>
+</div>
+<div class="rp-art" aria-hidden="true"><img src="./assets/hero.svg" alt="" width="560" height="420" loading="eager"></div>
 </div></section>
 <section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «ابر و زیرساخت با فرض ایران» — این‌ها را چک کن</h2><p class="sace-sub">این کارت پیش‌نیاز واقعی را از امکانات اختیاری جدا می‌کند. خودارزیابی پایین صفحه فقط نقطه شروع پیشنهادی و چند موضوع برای مرور نشان می‌دهد؛ آزمون استاندارد مهارت نیست.</p><ul class="sace-reqs"><li><b>یک محیط Linux</b><span>لینوکس نصب‌شده، VM یا WSL2 کافی است؛ VPS لازم نیست.</span></li><li><b>دسترسی به ترمینال و SSH</b><span>اگر تازه‌کاری، مرحله ۰۱ همین مسیر پایه‌ها را می‌پوشاند.</span></li><li><b>دامنه فقط برای آزمایش عمومی</b><span>تمرین localhost و شبکه خصوصی به دامنه نیاز ندارد؛ DNS عمومی/TLS عمومی یک آزمایش اختیاری است.</span></li><li><b>هزینه پایه صفر تا کم، با محدودیت سخت‌افزار</b><span>نرم‌افزار محلی می‌تواند رایگان باشد؛ برق، دیسک، اینترنت، دامنه و VPS در صورت استفاده ممکن است هزینه داشته باشند.</span></li></ul><div class="sace-meta"><span class="sace-tag">هدف: خودمیزبانی قابل دفاع</span><span class="sace-tag">خروجی: سرویس با بکاپ و پایش</span><span class="sace-tag">بدون وابستگی به یک ابر خاص</span><span class="sace-tag">هزینه‌های اختیاری محاسبه‌شده</span></div></section>
 

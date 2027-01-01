@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="CLOUD &amp; SYSTEMS">
+<defs>
+<linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#f0abfc"/></linearGradient>
+<linearGradient id="gb" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0abfc"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#7dd3fc" stop-opacity=".32"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern>
+</defs>
+<rect x="14" y="14" width="532" height="392" rx="22" fill="#071216" fill-opacity=".28" stroke="#fff" stroke-opacity=".14"/>
+<rect x="14" y="14" width="532" height="392" rx="22" fill="url(#grid)"/>
+<circle cx="280" cy="210" r="170" fill="url(#glow)"/>
+<path d="M42 62h20M42 62v-18M518 62h-20M518 62v-18M42 358h20M42 358v18M518 358h-20M518 358v18" fill="none" stroke="#7dd3fc" stroke-opacity=".5" stroke-width="2"/>
+<text x="44" y="50" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" letter-spacing="2" fill="#7dd3fc" fill-opacity=".85">CLOUD &amp; SYSTEMS</text>
+<rect x="468" y="30" width="50" height="26" rx="6" fill="#fff" fill-opacity=".06" stroke="#f0abfc" stroke-opacity=".55"/>
+<text x="493" y="47" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" font-size="12" fill="#f0abfc">CL</text>
+<path d="M175 218a48 48 0 0 1 12-94 70 70 0 0 1 132-16 55 55 0 0 1 44 92 46 46 0 0 1-38 18z" stroke="url(#ga)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="#7dd3fc" fill-opacity=".07"/>
+<g fill="none" stroke="url(#gb)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect x="240" y="138" width="86" height="16" rx="4"/><rect x="240" y="160" width="86" height="16" rx="4"/><rect x="240" y="182" width="86" height="16" rx="4"/></g>
+<g fill="#7dd3fc"><circle cx="253" cy="146" r="2.5"/><circle cx="253" cy="168" r="2.5"/><circle cx="253" cy="190" r="2.5"/></g>
+<path d="M283 220v28M210 248H370M210 248v22M280 248v34M350 248v22" fill="none" stroke="url(#gb)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" stroke-opacity=".7"/>
+<g fill="#102430" stroke="url(#ga)" stroke-width="2"><circle cx="210" cy="286" r="12"/><circle cx="280" cy="298" r="12"/><circle cx="350" cy="286" r="12"/></g>
+<g fill="#f0abfc"><circle cx="210" cy="286" r="3"/><circle cx="280" cy="298" r="3"/><circle cx="350" cy="286" r="3"/></g>
+<text x="280" y="382" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#fff" fill-opacity=".55">BUILD → DEPLOY → OBSERVE</text>
+</svg>
